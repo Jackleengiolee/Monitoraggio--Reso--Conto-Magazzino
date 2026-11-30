@@ -1,1 +1,3 @@
-# Monitoraggio--Reso--Conto-Magazzino
+# MonMonitoraggio Resi di Magazzino e Ottimizzazione Flussi
+Panoramica del Progetto
+Questo progetto documenta l'analisi approfondita dei resi di magazzino, finalizzata all'ottimizzazione dei processi logistici e alla prevenzione delle anomalie di stock.  Power BI e l'automazione. Analizza e aggrega metriche sui resi di magazzino in Power BI, integrando flussi automatici per la pulizia dei dati e la generazione di report visivi per monitorare le anomalie di stock. Questo flusso aggrega i dati di rientro merci, applica regole di deduplicazione e formatta i risultati in tabelle HTML dinamiche per reportistica immediata.Attraverso l'integrazione di strumenti di analisi—itoraggio--Reso--Conto-Magazzino
